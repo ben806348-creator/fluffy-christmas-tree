@@ -1,8 +1,8 @@
 # 🎄 毛線球聖誕樹 · The Woolen Christmas Tree
 
-以 Claude Code 打造的互動 3D 毛線球聖誕樹（three.js，單一 HTML 檔，電腦與手機皆可遊玩），另附「圖片變毛絨 3D」Python 腳本與完整提示詞。
+互動 3D 毛線球聖誕樹（three.js，單一 HTML 檔，電腦與手機皆可遊玩），另附「圖片變毛絨 3D」Python 腳本與完整提示詞。
 
-*Interactive 3D woolen Christmas trees built with Claude Code — plus a script that turns any image into a plush 3D toy, and the full prompts used to make it all.*
+*Interactive 3D woolen Christmas trees — plus a script that turns any image into a plush 3D toy, and the full prompts used to make it all.*
 
 ### ▶ 線上遊玩 · Play online
 **https://ben806348-creator.github.io/fluffy-christmas-tree/**
