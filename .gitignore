@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+
+# 只留在本機、不公開
+1_聖誕樹成品/Chiikawa聖誕樹.html
+1_聖誕樹成品/毛絨角色聖誕樹.html
