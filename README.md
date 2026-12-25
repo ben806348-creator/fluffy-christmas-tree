@@ -46,7 +46,7 @@ python3 2_圖片變毛絨3D腳本/jpg2fluffy.py 你的圖片.png          # 長�
 python3 2_圖片變毛絨3D腳本/jpg2fluffy.py 你的圖片.png --pile   # 短絨
 ```
 
-**自己做一棵：** 依照 [`提示詞.md`](提示詞.md) 一步一段貼給 Claude Code。
+**自己做一棵：** 依照 [`提示詞.md`](提示詞.md) 一步一段貼給 AI 程式助手。
 
 完整說明請見 [`使用說明.md`](使用說明.md)。
 
