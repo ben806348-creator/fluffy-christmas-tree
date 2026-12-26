@@ -7,10 +7,10 @@
 ### ▶ 線上遊玩 · Play online
 **https://ben806348-creator.github.io/fluffy-christmas-tree/**
 
-| 許願星聖誕樹 · The Wishing Star Tree | 聖誕快樂鴨 · The Merry Duck |
+| 三麗鷗聖誕樹 · The Sanrio Christmas Tree | 聖誕快樂鴨 · The Merry Duck |
 |---|---|
-| ![許願星聖誕樹](assets/xmas.jpg) | ![聖誕快樂鴨](assets/duck.jpg) |
-| 毛線球堆成的大樹，掛滿毛絨角色；好事籤、角色圖鑑、願望卡、攝影機手勢 | 軟糖聖誕樹與一群會呱呱叫的小鴨；鴨鴨合唱、拆禮物、下雪 |
+| ![三麗鷗聖誕樹](assets/xmas.jpg) | ![聖誕快樂鴨](assets/duck.jpg) |
+| 毛線球堆成的大樹，掛滿毛絨三麗鷗角色；好事籤、角色圖鑑、願望卡、攝影機手勢 | 軟糖聖誕樹與一群會呱呱叫的小鴨；鴨鴨合唱、拆禮物、下雪 |
 
 ## 目錄結構 · Contents
 
@@ -19,9 +19,9 @@
 ├── index.html                  # 作品集入口頁 / Landing page
 ├── assets/                     # 入口頁截圖 / Screenshots
 ├── 1_聖誕樹成品/                # 聖誕樹成品 / The trees
-│   ├── Merry Xmas.html         # 許願星聖誕樹 / The Wishing Star Tree
+│   ├── Merry Xmas.html         # 三麗鷗聖誕樹 / The Sanrio Christmas Tree
 │   ├── 聖誕快樂鴨.html          # 聖誕快樂鴨 / The Merry Duck
-│   ├── 設計稿.html              # 許願星聖誕樹設計稿 / Design notes
+│   ├── 設計稿.html              # 三麗鷗聖誕樹設計稿 / Design notes
 │   └── 手勢說明圖.html          # 攝影機手勢說明 / Gesture guide
 ├── 2_圖片變毛絨3D腳本/          # 圖片變毛絨 3D / Image-to-plush script
 │   ├── jpg2fluffy.py
@@ -41,4 +41,4 @@ python3 2_圖片變毛絨3D腳本/jpg2fluffy.py 你的圖片.png          # 長�
 python3 2_圖片變毛絨3D腳本/jpg2fluffy.py 你的圖片.png --pile   # 短絨
 ```
 
-**自己做一棵：** 照 [`提示詞.md`](提示詞.md) 一步一段貼給 AI 程式助手，有聖誕快樂鴨和許願星聖誕樹兩套。
+**自己做一棵：** 照 [`提示詞.md`](提示詞.md) 一步一段貼給 AI 程式助手，有聖誕快樂鴨和三麗鷗聖誕樹兩套。
