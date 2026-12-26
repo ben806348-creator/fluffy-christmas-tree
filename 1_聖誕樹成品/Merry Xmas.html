@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>星夜毛絨聖誕樹</title>
+<title>許願星聖誕樹</title>
 <style>
 /* VOICE: 軟萌的毛氈玩具櫥窗，暖、圓、慢
    IDEA: 一棵毛線球堆成的聖誕樹，散開再合攏；樹裡藏著一個粉色毛氈禮盒，抓到了開出一張好事籤
@@ -5619,7 +5619,7 @@ function drawCard(x,cd,art){const T=cd.tier;
  const dy=342;x.strokeStyle=P.gd;x.lineWidth=.8;x.beginPath();x.moveTo(90,dy);x.lineTo(124,dy);x.moveTo(148,dy);x.lineTo(182,dy);x.stroke();x.fillStyle=P.gd;x.font=FF(11);x.fillText('✦',136,dy);
  x.fillStyle=P.ink2;x.font=FF(11);x.fillText(`No.${cd.no} · ${cd.who||''} 送給你`,136,361)}
 async function poster(cd){const W=1080,H=1440,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
- try{if(document.fonts&&document.fonts.load)await document.fonts.load(FF(40),cd.w+cd.line+TITLE_A+TITLE_B+TIERS[cd.tier].name+'好事籤星夜毛絨聖誕樹抽一張你的No./0123456789 ·')}catch(e){}
+ try{if(document.fonts&&document.fonts.load)await document.fonts.load(FF(40),cd.w+cd.line+TITLE_A+TITLE_B+TIERS[cd.tier].name+'好事籤許願星聖誕樹抽一張你的No./0123456789 ·')}catch(e){}
  const art=await loadImg(cd.img).catch(()=>null);
  x.fillStyle=grad(x,0,0,0,H,[[0,'#10153c'],[.35,'#262a64'],[.7,'#5a4486'],[1,'#b97e9c']]);x.fillRect(0,0,W,H);
  let sd=11;const rn=()=>(sd=(sd*16807)%2147483647)/2147483647;for(let i=0;i<160;i++){x.fillStyle=`rgba(255,250,235,${(.3+rn()*.7).toFixed(2)})`;x.beginPath();x.arc(rn()*W,rn()*H,1+rn()*3,0,7);x.fill()}
@@ -5629,16 +5629,16 @@ async function poster(cd){const W=1080,H=1440,c=document.createElement('canvas')
  st(TITLE_A,130,140);tx+=wA+10;st(TITLE_B,130,140);
  const S=2.72,oc=document.createElement('canvas');oc.width=Math.ceil(272*S);oc.height=Math.ceil(390*S);const ox=oc.getContext('2d');ox.scale(S,S);drawCard(ox,cd,art);
  x.save();x.translate(W/2,262+195*S);x.rotate(-2*Math.PI/180);x.shadowColor='rgba(10,8,40,.45)';x.shadowBlur=60;x.shadowOffsetY=30;x.drawImage(oc,-136*S,-195*S,272*S,390*S);x.restore();
- x.textAlign='center';x.font=FF(38);x.fillStyle='#fff3e0';x.fillText('星夜毛絨聖誕樹 · 拆一份你的聖誕祝福',W/2,H-62);
+ x.textAlign='center';x.font=FF(38);x.fillStyle='#fff3e0';x.fillText('許願星聖誕樹 · 拆一份你的聖誕祝福',W/2,H-62);
  return c}
 function shotShow(url){const el=$('shot');el.querySelector('img').src=url;el.querySelector('p').textContent=touchDev?'長按圖片，儲存到相簿':'在圖片上點右鍵，選「圖片另存為」';el.hidden=false}
 $('shotX').addEventListener('click',()=>{$('shot').hidden=true});
-const POST_TAGS=['星夜毛絨聖誕樹','聖誕樹','好事籤','聖誕節','接好運','2027'].map(t=>'#'+t+'[話題]#').join(' ');   // 發筆記時自動帶在正文末尾的話題詞
+const POST_TAGS=['許願星聖誕樹','聖誕樹','好事籤','聖誕節','接好運','2027'].map(t=>'#'+t+'[話題]#').join(' ');   // 發筆記時自動帶在正文末尾的話題詞
 let actBusy=false;
 async function cardAct(act){if(actBusy||!GF.card||!GF.revealed)return;actBusy=true;const cd=GF.card,quiet=e=>e&&(e.name==='AbortError'||/cancel/i.test(e.errMsg||''));
  try{const c=await(GF.poster||(GF.poster=poster(cd)));if(!c)throw new Error('poster');const url=c.toDataURL('image/jpeg',.92);
   const file=async()=>{if(MT&&typeof MT.writeTempFile==='function'){try{const r=await MT.writeTempFile({data:url});if(r&&r.filePath)return r.filePath}catch(e){}}return url};
-  const title=TITLE_A+TITLE_B+'：'+cd.w,content='我在星夜毛絨聖誕樹抽到了「'+cd.w+'」好事籤（'+TIERS[cd.tier].name.replace(/ .*/,'')+'）\n'+cd.line+'\n接好運 ✨\n\n'+POST_TAGS;
+  const title=TITLE_A+TITLE_B+'：'+cd.w,content='我在許願星聖誕樹抽到了「'+cd.w+'」好事籤（'+TIERS[cd.tier].name.replace(/ .*/,'')+'）\n'+cd.line+'\n接好運 ✨\n\n'+POST_TAGS;
   if(act==='save'){if(MT&&typeof MT.saveImageToPhotosAlbum==='function'){await MT.saveImageToPhotosAlbum({filePath:await file()});toast('已儲存到相簿 ✦',2400)}else shotShow(url)}
   else if(canPost)await MT.postNote({title:title.slice(0,20),content,pageType:'photo_publish',mediaInfo:{image_resources:[{url:await file()}]}});
   else{const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',.92)),f=new File([blob],'好事籤.jpg',{type:'image/jpeg'});
@@ -5829,7 +5829,7 @@ let wishCur=-1,wishObj=null;function wishShow(w,i){wishCur=i;wishObj=w;wishView.
 async function wishPoster(w){const W2=1080,H2=1440,c=document.createElement('canvas');c.width=W2;c.height=H2;const x=c.getContext('2d');x.fillStyle=grad(x,0,0,0,H2,[[0,'#10153c'],[.35,'#262a64'],[.7,'#5a4486'],[1,'#b97e9c']]);x.fillRect(0,0,W2,H2);
  for(let i=0;i<170;i++){x.fillStyle=`rgba(255,250,235,${(.3+Math.random()*.7).toFixed(2)})`;x.beginPath();x.arc(Math.random()*W2,Math.random()*H2,1+Math.random()*3,0,7);x.fill()}
  const tag=wishTex(w,true);x.save();x.translate(W2/2,730);x.rotate(-.035);x.shadowColor='rgba(8,6,36,.55)';x.shadowBlur=60;x.shadowOffsetY=30;x.drawImage(tag,-380,-494,760,988);x.restore();
- x.textAlign='center';x.textBaseline='middle';x.font=FF(66);x.fillStyle='#ffe3a0';x.fillText('2027 我的聖誕願望',W2/2,120);x.font=FF(36);x.fillStyle='#fff3e0';x.fillText('星夜毛絨聖誕樹 · 把願望掛上樹',W2/2,H2-58);return c}
+ x.textAlign='center';x.textBaseline='middle';x.font=FF(66);x.fillStyle='#ffe3a0';x.fillText('2027 我的聖誕願望',W2/2,120);x.font=FF(36);x.fillStyle='#fff3e0';x.fillText('許願星聖誕樹 · 把願望掛上樹',W2/2,H2-58);return c}
 wishView.addEventListener('click',async e=>{const b=e.target.closest('[data-w]');if(!b){if(e.target===wishView)wishView.hidden=true;return}const a=b.dataset.w;
  if(a==='x')wishView.hidden=true;else if(a==='del'){const m=wishM.splice(wishCur,1)[0];wishGrp.remove(m);WISHES.splice(wishCur,1);saveWishes();wishView.hidden=true;toast('已取下這張願望')}
  else if(a==='save'){const c=await wishPoster(wishObj);wishView.hidden=true;shotShow(c.toDataURL('image/jpeg',.92))}});
